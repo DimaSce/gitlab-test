@@ -1,0 +1,11 @@
+stages:
+  - test
+
+test-job:
+  stage: test
+  tags:
+    - local
+  script:
+    - echo "Runner is working!"
+    - pwd
+    - ls -la
