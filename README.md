@@ -1,4 +1,4 @@
-cat << 'EOF' > README.md
+
 # Local GitLab with GitLab Runner (Docker)
 
 This project allows you to run a **local GitLab CE** and **GitLab Runner** using Docker for testing and development.
